@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrow It Down</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Narrow it down</h1>
+    <p id="hint" aria-live="polite">I'm thinking of a number from 1 to 100.</p>
+
+    <div class="track" aria-hidden="true">
+      <div id="range" class="range"></div>
+      <div id="marks"></div>
+    </div>
+    <div class="ends"><span>1</span><span>100</span></div>
+
+    <form id="form">
+      <input id="guess" type="number" min="1" max="100" inputmode="numeric" placeholder="Your guess" required>
+      <button type="submit">Guess</button>
+    </form>
+
+    <p id="count">No guesses yet</p>
+    <button id="restart" hidden>Play again</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
